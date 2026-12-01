@@ -12,6 +12,14 @@
             padding-bottom: 8px;
         }
 
+        /* Compass mark between the title and the tagline */
+        body.page-index .hero-compass {
+            display: block;
+            width: 132px;
+            height: 132px;
+            margin: 14px auto 16px;
+        }
+
         body.page-index .features {
             grid-template-columns: repeat(3, 1fr);
             gap: 12px;
@@ -51,6 +59,12 @@
             body.page-index .features {
                 grid-template-columns: 1fr;
             }
+
+            body.page-index .hero-compass {
+                width: 104px;
+                height: 104px;
+                margin: 10px auto 12px;
+            }
         }
     </style>
     
@@ -64,6 +78,7 @@
 
         <div class="hero">
             <h1>Life Compass</h1>
+            <img src="compass-hero.webp" alt="" class="hero-compass" width="132" height="132" decoding="async">
             <p class="tagline">Plan Your Best Life</p>
             <p class="description">A complete goal tracking and life planning system. Set goals, track progress,
                 unlock achievements and get AI powered recommendations. Synced securely to your account.</p>
